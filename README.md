@@ -45,7 +45,7 @@ pip install matplotlib
 
 2. Clone the Repository
 
-git clone [https://github.com/YOUR_USERNAME/Kernel-Knights.git](https://github.com/Kshitij28042003/Kernel-Knights.git)
+git clone [https://github.com/Kshitij28042003/Kernel-Knights.git](https://github.com/Kshitij28042003/Kernel-Knights.git)
 cd Kernel-Knights
 
 
